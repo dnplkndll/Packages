@@ -756,3 +756,101 @@ code {
 .draggable-wrapper:hover .drag-indicator {
   opacity: 1 !important;
 }
+
+/* ── Dark mode ── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --light-bg-text-color: #E0E0E0;
+    --light-bg-link-color: #6CB4EE;
+    --dark-bg-text-color: #EEEEEE;
+    --dark-bg-link-color: #FFFFFF;
+    --nav-bg-color: #1E1E1E;
+  }
+
+  body {
+    background-color: #121212;
+    color: var(--light-bg-text-color);
+  }
+
+  a {
+    color: var(--light-bg-link-color);
+  }
+
+  /* Sections — prevent transparent/white backgrounds */
+  .page .section {
+    background-color: inherit;
+  }
+
+  /* Navbar */
+  #navbar {
+    box-shadow: 0px 3px 3px 0px #000;
+  }
+
+  #navbar .nav-link {
+    color: #CCC;
+  }
+
+  #navbar:not(.transparent) button,
+  #navbar.transparent.light button {
+    color: #CCC;
+  }
+
+  /* Login box */
+  #loginBox {
+    background-color: #1E1E1E;
+    border-color: #444;
+  }
+
+  /* Code blocks */
+  code {
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+  }
+
+  pre {
+    background-color: #1E1E1E;
+    border-left-color: #555;
+  }
+
+  pre.code-block code {
+    color: #E0E0E0;
+  }
+
+  /* Markdown preview tables */
+  #markdownPreview table td,
+  #markdownPreview table th {
+    border-color: #444;
+  }
+
+  /* Embedded layout */
+  #embeddedLayout {
+    background-color: #121212;
+  }
+
+  /* Form controls */
+  .form-control::placeholder {
+    color: #666;
+  }
+
+  /* Button overrides */
+  .btn-light {
+    border-color: #999;
+  }
+
+  .btn-info {
+    background-color: var(--light-bg-link-color);
+    border-color: var(--light-bg-link-color);
+  }
+
+  /* Edit buttons */
+  .sectionEditButton,
+  .elementEditButton {
+    background-color: #2A2A2A;
+    color: #E0E0E0;
+  }
+
+  /* Column hover in edit mode */
+  .columnWrapper:hover {
+    background-color: #662222;
+  }
+}
